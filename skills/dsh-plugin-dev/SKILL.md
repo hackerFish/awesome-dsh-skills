@@ -53,3 +53,4 @@ dsh --profile web --dump-config     # 确认你的行进入配置
 
 - 依赖能省则省；避免 `postinstall`/`prepare` 脚本（会让用户安装变复杂）
 - 官方当前不接受外部 PR，生态贡献以插件与内容为主
+- 细分主题走专门技能：client 半端见 `dsh-plugin-client`，UI 国际化见 `dsh-plugin-i18n`，发布与生态收录见 `dsh-plugin-publish`
