@@ -33,7 +33,7 @@ cp -r ~/dsh-skills/skills/* ~/.dsh/skills/     # 全部
 
 **内容红线**：只写验证过的事实；涉及 DSH 的命令与结构以官方包为准；不收录未经检验的"魔法提示词"。
 
-## 技能清单（18）
+## 技能清单（19）
 
 | 技能 | 用途 |
 |---|---|
@@ -45,6 +45,7 @@ cp -r ~/dsh-skills/skills/* ~/.dsh/skills/     # 全部
 | [dsh-plugin-client](skills/dsh-plugin-client/SKILL.md) | DSH 插件 client 半端：slot 与标准-kit 注册、双目标构建、`__ModuleLoader__` 包装与自测 |
 | [dsh-plugin-i18n](skills/dsh-plugin-i18n/SKILL.md) | DSH 插件 UI 国际化（中/英）：locale 命名空间、slot `locale` 声明、`t()` 取词与即时切换 |
 | [dsh-plugin-publish](skills/dsh-plugin-publish/SKILL.md) | 发布 DSH 插件并收录进生态：构建产物入库、GitHub 建仓与 topics、awesome 列表 PR、编码陷阱 |
+| [dsh-preset-authoring](skills/dsh-preset-authoring/SKILL.md) | 编写/修改 DSH agent 预设（`agent.cordis.yml` + `preset.yml`）：已验证行结构、id 规则、`.agent-presets` 落位与 harness 校验 |
 | [dsh-dependency-audit](skills/dsh-dependency-audit/SKILL.md) | 依赖审计与升级回滚预案 |
 | [dsh-refactor-safe](skills/dsh-refactor-safe/SKILL.md) | 先立测试基线，小步安全重构 |
 | [dsh-debug-session](skills/dsh-debug-session/SKILL.md) | DSH 启动/插件异常排查流程 |
