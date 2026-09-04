@@ -29,7 +29,7 @@ cp -r ~/dsh-skills/skills/* ~/.dsh/skills/     # 全部
 每个技能入库前必须通过两道关：
 
 1. **格式校验**：`node tools/validate-skills.mjs` 全绿——name 规则、frontmatter 字段白名单、布尔字段取值、单层结构，逐条对照官方实现规则。
-2. **加载冒烟**：在隔离的 `DSH_HOME` 中放入技能并启动 `dsh --profile web --dump-config`，确认启动干净。
+2. **加载冒烟**：`node tools/smoke-load.mjs`——用真实 DSH 的官方 `@deepseek-ai/dsh-skill-filesystem` provider 在隔离 `DSH_HOME` 中实载全部技能，断言无缺失/无解析拒绝。需要本机装有 DSH（包路径自动解析，或 `--pkg <路径>` 显式指定）。最近一次实测 `dsh-skill-filesystem@0.1.1-rc.2`（2026-09）。
 
 **内容红线**：只写验证过的事实；涉及 DSH 的命令与结构以官方包为准；不收录未经检验的"魔法提示词"。
 

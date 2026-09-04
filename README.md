@@ -19,7 +19,7 @@ cp -r ~/dsh-skills/skills/* ~/.dsh/skills/   # all, or copy individual skill dir
 ## Quality gates (every skill)
 
 1. `node tools/validate-skills.mjs` — field whitelist, kebab-case names, boolean value forms, single-level structure, per official rules
-2. Load smoke test in an isolated `DSH_HOME` (skills placed, harness booted clean)
+2. `node tools/smoke-load.mjs` — loads every skill through the real `@deepseek-ai/dsh-skill-filesystem` provider in an isolated `DSH_HOME` and asserts all register with no parse rejections. Needs a local DSH install; auto-resolves the package or pass `--pkg <path>`. Last verified against `dsh-skill-filesystem@0.1.1-rc.2` (2026-09).
 3. Content rule: verified facts only; no unverified "magic prompts"
 
 ## Skills (18)
